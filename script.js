@@ -1,0 +1,1 @@
+function render(){document.getElementById('result').textContent=({'#/a':'Hi','#/b':'Hello','#/c':'Welcome'})[location.hash]||'';}window.addEventListener('hashchange',render);render();
